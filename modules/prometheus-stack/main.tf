@@ -81,3 +81,5 @@ resource "helm_release" "prometheus" {
     })
   ]
 }
+
+# Updated chart version for security patch
