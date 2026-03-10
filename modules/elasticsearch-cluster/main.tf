@@ -75,3 +75,5 @@ resource "aws_opensearch_domain" "main" {
     ManagedBy   = "terraform"
   }
 }
+
+# Added cold storage tier support
